@@ -1,0 +1,14 @@
+# YouTube Creator AI Agent - 의존성 패키지
+# Python >=3.10, <3.14 권장
+
+# 환경 변수 로드 (.env 파일)
+python-dotenv>=1.0.0
+
+# CrewAI: 멀티 에이전트 협업 프레임워크
+crewai>=0.80.0
+
+# CrewAI 도구: 웹 검색, 스크래핑 등
+crewai-tools>=0.14.0
+
+# LangChain OpenAI: GPT 모델 연동
+langchain-openai>=0.2.0
